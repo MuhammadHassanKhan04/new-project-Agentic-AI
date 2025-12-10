@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark Tank Pakistan - Where Pakistan's Brightest Minds Secure Game-Changing Investments!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary-color: #0033a0;
+            --secondary-color: #e63946;
+            --accent-color: #2a9d8f;
+            --gold-color: #ffd700;
+            --light-color: #f8f9fa;
+            --dark-color: #1a1a2e;
+            --gray-color: #6c757d;
+            --light-blue: #e7f1ff;
+            --border-radius: 10px;
+            --box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+        
+        body {
+            line-height: 1.7;
+            color: var(--dark-color);
+            background-color: #fefefe;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-padding {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 15px;
+            text-align: center;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 5px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: var(--gray-color);
+            max-width: 700px;
+            margin: 0 auto 60px;
+            font-size: 1.2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            background: linear-gradient(135deg, var(--primary-color), #0044cc);
+            color: white;
+            border-radius: var(--border-radius);
+            font-weight: 700;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            text-align: center;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(0, 51, 160, 0.2);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--secondary-color), #ff6b6b);
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .btn:hover:before {
+            left: 0;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 51, 160, 0.3);
+        }
+        
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--secondary-color), #ff6b6b);
+        }
+        
+        .btn-secondary:before {
+            background: linear-gradient(135deg, var(--primary-color), #0044cc);
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        
+        header.scrolled {
+            padding: 10px 0;
+            background-color: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            color: var(--secondary-color);
+            font-size: 2.2rem;
+            margin-right: 10px;
+        }
+        
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .logo-text span {
+            color: var(--secondary-color);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            font-weight: 600;
+            transition: var(--transition);
+            padding: 8px 0;
+            position: relative;
+            color: var(--dark-color);
+            font-size: 1.05rem;
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            transition: var(--transition);
+            border-radius: 3px;
+        }
+        
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 51, 160, 0.85), rgba(0, 51, 160, 0.9)), url('https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 180px 0 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(to top, #fefefe, transparent);
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 25px;
+            line-height: 1.2;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 850px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+        }
+        
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        /* Stats Section */
+        .stats-section {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 80px 0;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .stats-section:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.pexels.com/photos/355948/pexels-photo-355948.jpeg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.1;
+            z-index: -1;
+        }
+        
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: var(--border-radius);
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-10px);
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+        
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            color: var(--gold-color);
+        }
+        
+        .stat-text {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        /* Featured Content */
+        .featured-content {
+            position: relative;
+            background-color: #f9f9f9;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 40px;
+        }
+        
+        .content-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .content-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-image {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .content-card:hover .card-image img {
+            transform: scale(1.1);
+        }
+        
+        .card-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .card-content {
+            padding: 30px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            line-height: 1.4;
+        }
+        
+        .card-meta {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            color: var(--gray-color);
+            font-size: 0.95rem;
+        }
+        
+        .card-meta i {
+            margin-right: 8px;
+            color: var(--accent-color);
+        }
+        
+        /* Sharks Section */
+        .sharks-section {
+            background-color: #f0f7ff;
+            position: relative;
+        }
+        
+        .sharks-section:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(to bottom, white, transparent);
+        }
+        
+        .sharks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 35px;
+        }
+        
+        .shark-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .shark-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .shark-image {
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .shark-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .shark-card:hover .shark-image img {
+            transform: scale(1.05);
+        }
+        
+        .shark-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(to top, rgba(0, 51, 160, 0.8), transparent);
+            color: white;
+            padding: 20px;
+            text-align: left;
+        }
+        
+        .shark-overlay h3 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+        
+        .shark-overlay p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        /* Episodes Section */
+        .episodes-section {
+            position: relative;
+        }
+        
+        .episodes-slider {
+            position: relative;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        
+        .episodes-container {
+            display: flex;
+            gap: 30px;
+            transition: var(--transition);
+            padding: 10px;
+        }
+        
+        .episode-card {
+            min-width: 320px;
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+        
+        .episode-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .episode-number {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: var(--secondary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.3rem;
+            z-index: 2;
+        }
+        
+        .slider-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+        }
+        
+        .slider-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+        
+        .slider-btn:hover {
+            background-color: var(--secondary-color);
+            transform: scale(1.1);
+        }
+        
+        /* Calculator Tools */
+        .tools-section {
+            background: linear-gradient(135deg, #f0f7ff, #e6f0ff);
+        }
+        
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 35px;
+        }
+        
+        .tool-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 40px 30px;
+            transition: var(--transition);
+            box-shadow: var(--box-shadow);
+            border-top: 5px solid var(--primary-color);
+            text-align: center;
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-10px);
+            border-top-color: var(--secondary-color);
+        }
+        
+        .tool-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .tool-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+        
+        /* Testimonials */
+        .testimonials-section {
+            background-color: var(--dark-color);
+            color: white;
+            position: relative;
+        }
+        
+        .testimonials-section:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.pexels.com/photos/3761509/pexels-photo-3761509.jpeg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.1;
+        }
+        
+        .testimonials-container {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .testimonial-slider {
+            overflow: hidden;
+        }
+        
+        .testimonial-track {
+            display: flex;
+            transition: var(--transition);
+        }
+        
+        .testimonial-card {
+            min-width: 100%;
+            padding: 50px;
+            text-align: center;
+        }
+        
+        .testimonial-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--gold-color);
+        }
+        
+        .testimonial-role {
+            font-size: 1rem;
+            color: #aaa;
+        }
+        
+        /* Newsletter */
+        .newsletter-section {
+            background: linear-gradient(135deg, var(--primary-color), #0044cc);
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .newsletter-section:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+            opacity: 0.2;
+        }
+        
+        .newsletter-form {
+            max-width: 600px;
+            margin: 50px auto 0;
+            display: flex;
+            gap: 15px;
+        }
+        
+        .newsletter-input {
+            flex-grow: 1;
+            padding: 18px 25px;
+            border-radius: var(--border-radius);
+            border: none;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #0f0f1a;
+            color: #ddd;
+            padding-top: 80px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-logo span {
+            color: var(--secondary-color);
+        }
+        
+        .footer-about p {
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+        
+        .footer-heading {
+            font-size: 1.3rem;
+            color: white;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-heading:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links ul li {
+            margin-bottom: 15px;
+        }
+        
+        .footer-links ul li a {
+            transition: var(--transition);
+            color: #aaa;
+        }
+        
+        .footer-links ul li a:hover {
+            color: var(--secondary-color);
+            padding-left: 8px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #333;
+            color: #888;
+            font-size: 0.95rem;
+        }
+        
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .floating {
+            animation: float 5s ease-in-out infinite;
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+            box-shadow: 0 5px 15px rgba(0, 51, 160, 0.3);
+        }
+        
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+        
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .section-padding {
+                padding: 80px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.6rem;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            nav ul {
+                position: fixed;
+                top: 90px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 90px);
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                padding-top: 60px;
+                transition: var(--transition);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                z-index: 1000;
+            }
+            
+            nav ul.active {
+                left: 0;
+            }
+            
+            nav ul li {
+                margin: 20px 0;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                padding: 150px 0 100px;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .tools-grid, .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+            
+            .section-title {
+                font-size: 1.9rem;
+            }
+            
+            .stats-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .sharks-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .episode-card {
+                min-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-container">
+                <div class="logo">
+                    <i class="fas fa-shark logo-icon"></i>
+                    <div class="logo-text">SHARK<span>TANK</span> PAKISTAN</div>
+                </div>
+                
+                <nav>
+                    <ul id="nav-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#stats">Success Stats</a></li>
+                        <li><a href="#sharks">Sharks</a></li>
+                        <li><a href="#episodes">Episodes</a></li>
+                        <li><a href="#tools">Calculators</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="mobile-menu-btn" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1 class="animate__animated animate__fadeInDown">Where Pakistan's Brightest Minds Secure Game-Changing Investments!</h1>
+            <p class="animate__animated animate__fadeIn animate__delay-1s">Welcome To Sharks Tank Pakistan — The Ultimate Platform Where Bold Entrepreneurs Pitch Their Innovative Ideas To Pakistan's Top Investors. Watch Dreams Come To Life As Passionate Founders Seek Funding To Transform Their Visions Into Successful Ventures.</p>
+            <div class="hero-btns animate__animated animate__fadeInUp animate__delay-2s">
+                <a href="#episodes" class="btn">Watch Episodes <i class="fas fa-play-circle"></i></a>
+                <a href="#sharks" class="btn btn-secondary">Meet The Sharks <i class="fas fa-users"></i></a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats-section section-padding" id="stats">
+        <div class="container">
+            <h2 class="section-title">Shark Tank Pakistan By Numbers</h2>
+            <p class="section-subtitle">The impact of Shark Tank Pakistan on the entrepreneurial ecosystem</p>
+            
+            <div class="stats-container">
+                <div class="stat-card floating" style="animation-delay: 0s;">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-text">Pitches Featured</div>
+                </div>
+                <div class="stat-card floating" style="animation-delay: 0.2s;">
+                    <div class="stat-number" data-target="35">0</div>
+                    <div class="stat-text">Deals Secured</div>
+                </div>
+                <div class="stat-card floating" style="animation-delay: 0.4s;">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-text">Million+ PKR Invested</div>
+                </div>
+                <div class="stat-card floating" style="animation-delay: 0.6s;">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-text">Jobs Created</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured Content -->
+    <section class="featured-content section-padding" id="news">
+        <div class="container">
+            <h2 class="section-title">Latest From Shark Tank Pakistan</h2>
+            <p class="section-subtitle">Stay updated with the latest news, articles, and success stories</p>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg" alt="Business Investment">
+                        <div class="card-badge">Featured</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>12 Proven Methods to Streamline Small Business Operations</h3>
+                        <div class="card-meta">
+                            <i class="far fa-user"></i> By Huma | <i class="far fa-calendar"></i> Dec 10, 2025
+                        </div>
+                        <p>Running a small business is no easy task — every hour, tool, and decision matters. Discover proven strategies to optimize your operations.</p>
+                        <a href="#" class="btn" style="margin-top: auto; padding: 12px 24px;">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg" alt="Startup Funding">
+                        <div class="card-badge">Guide</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Investment Funds for Developing Countries: Best Guide 2025</h3>
+                        <div class="card-meta">
+                            <i class="far fa-user"></i> By Huma | <i class="far fa-calendar"></i> Dec 5, 2025
+                        </div>
+                        <p>Investment funds for developing countries are pooled capital vehicles that invest in projects, companies, and infrastructure.</p>
+                        <a href="#" class="btn" style="margin-top: auto; padding: 12px 24px;">Read Guide</a>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg" alt="Startup Calculator">
+                        <div class="card-badge">Tool</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Startup Dilution Calculator: How Much Equity Should You Give Away?</h3>
+                        <div class="card-meta">
+                            <i class="far fa-user"></i> By Huma | <i class="far fa-calendar"></i> Nov 28, 2025
+                        </div>
+                        <p>Model your funding round to understand equity dilution with our premium tool + cap table simulation. Essential for every startup founder.</p>
+                        <a href="#" class="btn" style="margin-top: auto; padding: 12px 24px;">Use Calculator</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sharks Section -->
+    <section class="sharks-section section-padding" id="sharks">
+        <div class="container">
+            <h2 class="section-title">Meet The Sharks</h2>
+            <p class="section-subtitle">Pakistan's Top Investors & Business Leaders</p>
+            
+            <div class="sharks-grid">
+                <div class="shark-card">
+                    <div class="shark-image">
+                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg" alt="Rabab Hashim">
+                        <div class="shark-overlay">
+                            <h3>Rabab Hashim</h3>
+                            <p>Host of Shark Tank Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="shark-card">
+                    <div class="shark-image">
+                        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg" alt="Rabeel Warraich">
+                        <div class="shark-overlay">
+                            <h3>Rabeel Warraich</h3>
+                            <p>Powerhouse Investor</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="shark-card">
+                    <div class="shark-image">
+                        <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg" alt="Romanna Dada">
+                        <div class="shark-overlay">
+                            <h3>Romanna Dada</h3>
+                            <p>Seasoned Entrepreneur</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="shark-card">
+                    <div class="shark-image">
+                        <img src="https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg" alt="Faisal Aftab">
+                        <div class="shark-overlay">
+                            <h3>Faisal Aftab</h3>
+                            <p>Venture Capitalist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Episodes Section -->
+    <section class="episodes-section section-padding" id="episodes">
+        <div class="container">
+            <h2 class="section-title">Watch Shark Tank Pakistan Episodes</h2>
+            <p class="section-subtitle">Relive every pitch, negotiation, and deal from all episodes</p>
+            
+            <div class="episodes-slider">
+                <div class="episodes-container" id="episodes-container">
+                    <!-- Episodes will be added via JavaScript -->
+                </div>
+            </div>
+            
+            <div class="slider-nav">
+                <button class="slider-btn" id="prev-episode"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn" id="next-episode"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Calculator Tools -->
+    <section class="tools-section section-padding" id="tools">
+        <div class="container">
+            <h2 class="section-title">Finance Calculators</h2>
+            <p class="section-subtitle">Powerful tools to help you plan, fund, and grow your business</p>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Equity Loan Calculator</h3>
+                    <p>Ready to fund your business ideas and take your venture to the next level? Use our Equity Loan Calculator today to unlock the funding potential your business needs.</p>
+                    <a href="#" class="btn" style="margin-top: 20px;">Calculate Now</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Business Valuation Calculator</h3>
+                    <p>Discover Your Business's True Worth with Our Valuation Calculator! Assess your business's worth, attract investors, and pave the way for innovation and success.</p>
+                    <a href="#" class="btn" style="margin-top: 20px;">Calculate Now</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>LLM API Price Calculator</h3>
+                    <p>Real-time pricing as of 2025. Compare 10+ AI providers. Configure input/output tokens to calculate costs for your AI projects and applications.</p>
+                    <a href="#" class="btn" style="margin-top: 20px;">Compare Providers</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials -->
+    <section class="testimonials-section section-padding" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Success Stories</h2>
+            <p class="section-subtitle">Hear from entrepreneurs who transformed their businesses on Shark Tank Pakistan</p>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <!-- Testimonials will be added via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="container">
+            <h2 class="section-title">Join the Shark Tank Pakistan Community!</h2>
+            <p class="section-subtitle">Don't miss exclusive insights, updates, and behind-the-scenes content</p>
+            
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                <button type="submit" class="btn">Subscribe Now <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="featured-content section-padding" id="about">
+        <div class="container">
+            <h2 class="section-title">About Shark Tank Pakistan</h2>
+            <p class="section-subtitle">Transforming dreams into reality, one pitch at a time</p>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/3184405/pexels-photo-3184405.jpeg" alt="Shark Tank Studio">
+                    </div>
+                    <div class="card-content">
+                        <h3>Our Mission</h3>
+                        <p>Shark Tank Pakistan aims to transform dreams into reality by fostering creativity, mentorship, and collaboration, fueling economic growth and entrepreneurial success across Pakistan.</p>
+                        <a href="#" class="btn" style="margin-top: 20px;">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg" alt="Entrepreneurs">
+                    </div>
+                    <div class="card-content">
+                        <h3>For Entrepreneurs</h3>
+                        <p>Our platform empowers aspiring entrepreneurs to showcase their business ideas and secure life-changing investments from top industry leaders.</p>
+                        <a href="#" class="btn" style="margin-top: 20px;">Apply Now</a>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/38271/ipad-map-tablet-internet-38271.jpeg" alt="Season 2">
+                    </div>
+                    <div class="card-content">
+                        <h3>Season 2 Coming Soon</h3>
+                        <p>Season 1 recently concluded, and we're preparing for an even bigger Season 2. Stay tuned for announcements and application details.</p>
+                        <a href="#" class="btn" style="margin-top: 20px;">Stay Updated</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">SHARK<span>TANK</span> PAKISTAN</div>
+                    <p>Where Pakistan's Brightest Minds Secure Game-Changing Investments! Join us and be part of a revolutionary journey to shape the future of entrepreneurship.</p>
+                    <div class="social-links" style="display: flex; gap: 15px; margin-top: 20px;">
+                        <a href="#" style="width: 40px; height: 40px; background-color: #333; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; transition: var(--transition);"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" style="width: 40px; height: 40px; background-color: #333; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; transition: var(--transition);"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="width: 40px; height: 40px; background-color: #333; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; transition: var(--transition);"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="width: 40px; height: 40px; background-color: #333; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; transition: var(--transition);"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sharks">Meet The Sharks</a></li>
+                        <li><a href="#episodes">Watch Episodes</a></li>
+                        <li><a href="#tools">Finance Calculators</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Resources</h3>
+                    <ul>
+                        <li><a href="#">Entrepreneur Guides</a></li>
+                        <li><a href="#">Pitch Preparation</a></li>
+                        <li><a href="#">Investment Tips</a></li>
+                        <li><a href="#">Business Valuation</a></li>
+                        <li><a href="#">Startup Funding</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@sharkstankpakistan.pk</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Shark Tank Pakistan. All rights reserved. | Stay tuned for updates about Season 2!</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        mobileMenuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuToggle.querySelector('i').classList.toggle('fa-bars');
+            mobileMenuToggle.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('nav ul li a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuToggle.querySelector('i').classList.add('fa-bars');
+                mobileMenuToggle.querySelector('i').classList.remove('fa-times');
+            });
+        });
+        
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('active');
+            } else {
+                backToTop.classList.remove('active');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Animated Counter for Stats
+        const statNumbers = document.querySelectorAll('.stat-number');
+        
+        const animateCounter = (element) => {
+            const target = parseInt(element.getAttribute('data-target'));
+            const increment = target / 100;
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + '+';
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current) + '+';
+                }
+            }, 20);
+        };
+        
+        // Intersection Observer for stats animation
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        statNumbers.forEach(stat => {
+            statsObserver.observe(stat);
+        });
+        
+        // Episodes Slider
+        const episodes = [
+            { number: 13, title: "Grand Finale", desc: "The grand finale delivered an unforgettable showcase of innovative pitches and life-changing deals.", image: "https://images.pexels.com/photos/3761509/pexels-photo-3761509.jpeg" },
+            { number: 12, title: "Inspiring Pitches", desc: "Showcased a dynamic range of innovative pitches that highlighted the entrepreneurial spirit.", image: "https://images.pexels.com/photos/3183186/pexels-photo-3183186.jpeg" },
+            { number: 11, title: "Lessons and Deals", desc: "An exciting array of entrepreneurial talent, highlighting innovation driving Pakistan's economy.", image: "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg" },
+            { number: 10, title: "Innovation Showcase", desc: "Another round of thrilling entrepreneurial pitches with innovative solutions to everyday problems.", image: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg" },
+            { number: 9, title: "Passion & Innovation", desc: "Introduces us to more inspiring entrepreneurs pitching their groundbreaking business ideas.", image: "https://images.pexels.com/photos/3182773/pexels-photo-3182773.jpeg" }
+        ];
+        
+        const episodesContainer = document.getElementById('episodes-container');
+        let currentEpisodeIndex = 0;
+        
+        episodes.forEach((episode, index) => {
+            const episodeCard = document.createElement('div');
+            episodeCard.className = 'episode-card';
+            episodeCard.innerHTML = `
+                <div class="card-image">
+                    <img src="${episode.image}" alt="Episode ${episode.number}">
+                    <div class="episode-number">${episode.number}</div>
+                </div>
+                <div class="card-content">
+                    <h3>Episode ${episode.number}: ${episode.title}</h3>
+                    <p>${episode.desc}</p>
+                    <a href="#" class="btn" style="margin-top: 20px;">Watch Now <i class="fas fa-play"></i></a>
+                </div>
+            `;
+            episodesContainer.appendChild(episodeCard);
+        });
+        
+        // Testimonials
+        const testimonials = [
+            { text: "Shark Tank Pakistan changed my life. The investment and mentorship I received helped scale my business 10x in just one year.", author: "Ahmed Raza", role: "Founder, TechInnovate" },
+            { text: "Pitching on Shark Tank was nerve-wracking but worth it. I secured not just funding but invaluable guidance from industry leaders.", author: "Sara Khan", role: "CEO, EcoSolutions" },
+            { text: "The exposure from Shark Tank Pakistan brought investors, customers, and opportunities I never imagined possible for my startup.", author: "Bilal Ahmed", role: "Founder, HealthPlus" }
+        ];
+        
+        const testimonialTrack = document.getElementById('testimonial-track');
+        let currentTestimonialIndex = 0;
+        
+        testimonials.forEach((testimonial, index) => {
+            const testimonialCard = document.createElement('div');
+            testimonialCard.className = 'testimonial-card';
+            testimonialCard.innerHTML = `
+                <div class="testimonial-text">"${testimonial.text}"</div>
+                <div class="testimonial-author">${testimonial.author}</div>
+                <div class="testimonial-role">${testimonial.role}</div>
+            `;
+            testimonialTrack.appendChild(testimonialCard);
+        });
+        
+        // Auto-slide testimonials
+        setInterval(() => {
+            currentTestimonialIndex = (currentTestimonialIndex + 1) % testimonials.length;
+            testimonialTrack.style.transform = `translateX(-${currentTestimonialIndex * 100}%)`;
+        }, 5000);
+        
+        // Newsletter Form Submission
+        const newsletterForm = document.getElementById('newsletter-form');
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            
+            if (email) {
+                // Show success message
+                const btn = this.querySelector('.btn');
+                const originalText = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i> Subscribed!';
+                btn.style.backgroundColor = '#2a9d8f';
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.style.backgroundColor = '';
+                    this.reset();
+                }, 3000);
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Floating animation for multiple elements
+        const floatingElements = document.querySelectorAll('.floating');
+        floatingElements.forEach((el, index) => {
+            el.style.animationDelay = `${index * 0.2}s`;
+        });
+    </script>
+</body>
+</html>
